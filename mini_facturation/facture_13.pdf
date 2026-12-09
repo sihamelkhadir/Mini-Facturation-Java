@@ -1,0 +1,1 @@
+<html><head><meta charset='UTF-8'><title>Facture</title></head><body><h1>FACTURE</h1><table border='1' cellpadding='10'><tr><th>Produit</th><th>Quantité</th><th>Prix Unitaire</th><th>Sous-total</th></tr><tr><td>Cahier</td><td>2</td><td>10,00</td><td>20,00</td></tr><tr><td colspan='3'>TOTAL</td><td>20,00</td></tr></table></body></html>
